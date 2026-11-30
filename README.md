@@ -3,10 +3,10 @@
 This is a [Kodi](https://kodi.tv) audio decoder addon for PSF files.
 
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](LICENSE.md)
-[![Build and run tests](https://github.com/xbmc/audiodecoder.upse/actions/workflows/build.yml/badge.svg?branch=Nexus)](https://github.com/xbmc/audiodecoder.upse/actions/workflows/build.yml)
-[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.audiodecoder.upse?branchName=Nexus)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=17&branchName=Nexus)
-[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/audiodecoder.upse/job/Nexus/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Faudiodecoder.upse/branches/)
-<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/audiodecoder.upse?branch=Nexus&svg=true)](https://ci.appveyor.com/project/xbmc/audiodecoder-upse?branch=Nexus) -->
+[![Build and run tests](https://github.com/xbmc/audiodecoder.upse/actions/workflows/build.yml/badge.svg?branch=Q)](https://github.com/xbmc/audiodecoder.upse/actions/workflows/build.yml)
+[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.audiodecoder.upse?branchName=Q)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=17&branchName=Q)
+[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/audiodecoder.upse/job/Q/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Faudiodecoder.upse/branches/)
+<!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/audiodecoder.upse?branch=Q&svg=true)](https://ci.appveyor.com/project/xbmc/audiodecoder-upse?branch=Q) -->
 
 ## Build instructions
 
